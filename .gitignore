@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# MetaTrader build and test artifacts
+*.ex5
+*.log
+Tester/
+Profiles/
